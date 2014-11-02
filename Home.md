@@ -5,6 +5,20 @@ This project contains a set of useful Java general utility classes. The classes 
  * primitive type to byte array conversions
  * cryptographically secure random number generation for specific purposes
 
+## Table of Contents
+ * [Release Notes](#release-notes)
+ * [Base 2 Conversions](#base-2-conversions)
+ * [Base 16 Conversions](#base-16-conversions)
+ * [Base 32 Conversions](#base-32-conversions)
+ * [Base 64 Conversions](#base-64-conversions)
+ * [Primitive Type to Byte Array Conversions](#primitive-type-to-byte-array-conversions)
+ * [Random Number Generation Utilities](#random-number-generation-utilities)
+ * [Example Code](#example-code)
+
+## Release Notes
+ * [Release 3.3 (October 2014)](https://github.com/craterdog/java-general-utilities/wiki/Release-Notes#release-30-october-2014)
+ * [earlier releases...](https://github.com/craterdog/java-general-utilities/wiki/Release-Notes)
+
 ## Base 2 Conversions
 The Base02Utils class provides static methods for encoding byte arrays into base 2 strings and decoding base 2 strings containing arbitrary white space into their corresponding byte array. All encoded strings are formatted into 80 character lines, each prepended with an arbitrary amount of white space. For example, a random 20 byte array might have the following base 2 output:
 
