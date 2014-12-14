@@ -8,7 +8,7 @@
 #### Summary of Changes
 Two new utility classes were added to this project:
  * A `UniversalHashFunction` class was added that supports a general hash function based on random seeds or pre-specified seeds. The algorithm used shoulds the approach defined by Martin Dietzfelbinger in his paper "A Reliable Randomized Algorithm for the Closest-Pair Problem".
- * A `NaturalComparator<T> class was added that can be used to compare any two objects of the same type. It uses the objects' `compareTo(T object)` method if one exists, otherwise it compares the string versions of the two objects.
+ * A `NaturalComparator<T>` class was added that can be used to compare any two objects of the same type. It uses the objects' `compareTo(T object)` method if one exists, otherwise it compares the string versions of the two objects.
 
 ## Release 3.3 (October 2014)
 
