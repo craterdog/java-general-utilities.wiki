@@ -9,7 +9,11 @@
    * [Contributing to the Project](https://github.com/craterdog/java-general-utilities/wiki/getting-started#contributing-to-the-project)
 
  * [Classes](https://github.com/craterdog/java-general-utilities/wiki/classes)
+   * [`NaturalComparator<T>`](https://github.com/craterdog/java-general-utilities/wiki/classes#naturalcomparatort)
+   * [`UniversalHashFunction`](https://github.com/craterdog/java-general-utilities/wiki/classes#universalhashfunction)
    * [`Base02Utils`](https://github.com/craterdog/java-general-utilities/wiki/classes#base02utils)
    * [`Base16Utils`](https://github.com/craterdog/java-general-utilities/wiki/classes#base16utils)
    * [`Base32Utils`](https://github.com/craterdog/java-general-utilities/wiki/classes#base32utils)
    * [`Base64Utils`](https://github.com/craterdog/java-general-utilities/wiki/classes#base64utils)
+   * [`RandomUtils`](https://github.com/craterdog/java-general-utilities/wiki/classes#randomutils)
+   * [`ByteUtils`](https://github.com/craterdog/java-general-utilities/wiki/classes#byteutils)
