@@ -69,9 +69,11 @@ The `NaturalComparator<T>` class can be used to compare any two objects of the s
 ## Universal Hash Function Generation
 The `UniversalHashFunction` class supports the generation of a general hash function based on random seeds or pre-specified seeds. The algorithm uses the approach defined by Martin Dietzfelbinger in his paper "A Reliable Randomized Algorithm for the Closest-Pair Problem".
 
-## Recognition
-*Crater Dog Technologies™* would like to recognize and thank the following
+To begin using the _Crater Dog Technologies™_ Java General Utilities, follow the links displayed in the sidebar to the right.
+
+### Recognition
+_Crater Dog Technologies™_ would like to recognize and thank the following
 companies for their contributions to the development and testing of various
 components within this project:
 
- * *Blackhawk Network* (http://blackhawknetwork.com)
+ * _Blackhawk Network_ (http://blackhawknetwork.com)
