@@ -5,7 +5,7 @@ This page provides simple coding examples for each of the general utilities clas
 
 The generated output for each example is also shown.
 
-#### Various Utility Classes
+### Various Utility Classes
 Here is some simple example code using the all of the `*Utils` classes:
 ```java
     // Generate a random integer
@@ -101,7 +101,7 @@ Its bytes in base 64 are:
     IGluIHRoZSB1bmRlcmdyb3d0aDsi
 ```
 
-#### NaturalComparator
+### NaturalComparator
 Here is some simple example code using the `NaturalComparator<T>` class:
 ```java
     // Compare two booleans
@@ -172,7 +172,7 @@ Mon Jan 12 03:20:54 MST 1970 is greater than Fri Jan 02 03:17:36 MST 1970.
 [1, 1, 2, 3, 5, 8, 13] is greater than [1, 1, 2, 3, 5, 8].
 ```
 
-#### UniversalHashFunction
+### UniversalHashFunction
 Here is some simple example code using the `UniversalHashFunction` class:
 ```java
     // Create a new random universal hash function with hash width of 32 bits
