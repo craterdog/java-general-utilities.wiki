@@ -1,4 +1,4 @@
-## Release 3.5 (December 2014)
+### Release 3.5 (December 2014)
 
 #### Quick Links
  * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-general-utilities%7C3.5%7Cjar)
@@ -12,7 +12,7 @@ Two new utility classes were added to this project:
 
 Fixed a [bug](https://github.com/craterdog/java-general-utilities/issues/3) in the `BaseXXUtils.encode(byte[] bytes)` methods so that it now encodes them into a single line.
 
-## Release 3.3 (October 2014)
+### Release 3.3 (October 2014)
 
 #### Quick Links
  * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-general-utilities%7C3.3%7Cjar)
