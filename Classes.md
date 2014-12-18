@@ -1,18 +1,18 @@
 The _Java General Utilities_ provides both utility classes that just define static functions and classes that can be used to perform common tasks.
 
-### `NaturalComparator<T>`
+#### `NaturalComparator<T>`
 The `NaturalComparator<T>` class can be used to compare any two objects of the same type. It uses the objects' `compareTo(T object)` method if one exists, otherwise it compares the string versions of the two objects.
 
 This utility class implements the following methods:
  * `int compare(T object1, T object2)`
 
-### `UniversalHashFunction`
+#### `UniversalHashFunction`
 The `UniversalHashFunction` class supports the generation of a general hash function based on random seeds or pre-specified seeds. The algorithm uses the approach defined by Martin Dietzfelbinger in his paper "A Reliable Randomized Algorithm for the Closest-Pair Problem".
 
 This utility class implements the following methods:
  * `int hashValue(Object object)`
 
-### `Base02Utils`
+#### `Base02Utils`
 The `Base02Utils` class provides static methods for encoding byte arrays into base 2 strings and decoding base 2 strings containing arbitrary white space into their corresponding byte array. All encoded strings are formatted into 80 character lines, each prepended with an arbitrary amount of white space. For example, a random 20 byte array might have the following base 2 output:
 
         00100001011100100100011000011010111100001000010111110010100110110010101000110101
@@ -23,7 +23,7 @@ This utility class implements the following (static) functions:
  * `String encode(byte[] bytes, String indentation)`
  * `byte[] decode(String base02)`
 
-### `Base16Utils`
+#### `Base16Utils`
 Similarly, the `Base16Utils` class provides static methods for encoding byte arrays into base 16 strings and decoding base 16 strings containing arbitrary white space into their corresponding byte array. All encoded strings are formatted into 80 character lines, each prepended with an arbitrary amount of white space. For example, a random 120 byte array might have the following base 16 output:
 
         E9EAEAF429E9C27C42D637EB438EDF65CB53FACBC659CAA19655CB7115CF9ED520131598527B03C6
@@ -35,7 +35,7 @@ This utility class implements the following (static) functions:
  * `String encode(byte[] bytes, String indentation)`
  * `byte[] decode(String base16)`
 
-### `Base32Utils`
+#### `Base32Utils`
 Similarly, the `Base32Utils` class provides static methods for encoding byte arrays into base 32 ('0'..'9', 'A'..'D', 'F'..'H', 'J'..'N', 'P'..'T', 'V'..'Z') strings and decoding base 32 strings containing arbitrary white space into their corresponding byte array. All encoded strings are formatted into 80 character lines, each prepended with an arbitrary amount of white space. For example, a random 200 byte array might have the following base 32 output:
 
         3S6CGCCVGVRS30AY24SS04NWLZF688VB1W9X79Q5YVMXTT01BMHDSLV94XK9BQC6AM4J6CFFNNAT42GD
@@ -50,7 +50,7 @@ This utility class implements the following (static) functions:
  * `String encode(byte[] bytes, String indentation)`
  * `byte[] decode(String base32)`
 
-### `Base64Utils`
+#### `Base64Utils`
 And finally, the `Base64Utils` class provides static methods for encoding byte arrays into standard base 64 ('0'..'9', 'a'..'z', 'A'..'Z', '+', '/') strings and decoding base 64 strings containing arbitrary white space into their corresponding byte array. All encoded strings are formatted into 80 character lines, each prepended with an arbitrary amount of white space. For example, a random 360 byte array might have the following base 64 output:
 
         SZm6+QD0gVl21T9ocqqIjL5lTE38pmU6Zm06rzMG5fJIxSemYoPUtSgKf1FVqD3WD4aWhfgHpn2aSYmI
@@ -65,7 +65,7 @@ This utility class implements the following (static) functions:
  * `String encode(byte[] bytes, String indentation)`
  * `byte[] decode(String base64)`
 
-### `RandomUtils`
+#### `RandomUtils`
 The `RandomUtils` class provides some simple static methods that generate cryptographically secure random numbers for specific purposes. The following types of random numbers can be generated:
 
  * a random integer (int)
@@ -81,7 +81,7 @@ This utility class implements the following (static) functions:
  * `double pickRandomGaussian()`
  * `byte[] generateRandomBytes(int numberOfBytes)`
 
-### `ByteUtils`
+#### `ByteUtils`
 The `java.lang.reflect.Array` class provides nice methods for storing Java primitive types into a byte array and reading them back out.  But the methods are not as flexible as they might be and they don't handle non-primitive types like `String`, `BigInteger`, and `BigDecimal`. The `ByteUtils` class addresses some of these short-comings and provides a consistent interface for all types. This class handles the following type conversions to an from byte arrays:
 
  * `boolean`
