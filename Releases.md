@@ -1,3 +1,15 @@
+### Release 3.6 (January 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-general-utilities%7C3.6%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-general-utilities/3.6/index.html)
+ * [Issue Tracking](https://github.com/craterdog/java-general-utilities/issues?q=milestone%3A%22January+2015%22)
+
+#### Summary of Changes
+The following changes were made to this project:
+ * The `RandomUtils` class `SecureRandom generator` attribute was made public so that it can be shared by other classes that need and instance. This should help improve performance since initializing an instance of that class takes a while.
+ * The parent `pom.xml` dependency was updated to use the latest (3.9) version. This increases all the parent dependencies to the latest (or nearly latest) versions of their dependencies. It also removed a dependency on the logback sfl4j implementation.
+
 ### Release 3.5 (December 2014)
 
 #### Quick Links
