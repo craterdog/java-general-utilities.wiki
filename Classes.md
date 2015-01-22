@@ -81,6 +81,8 @@ This utility class implements the following (static) functions:
  * `double pickRandomGaussian()`
  * `byte[] generateRandomBytes(int numberOfBytes)`
 
+The class also exposes a public static attribute `generator` of type `SecureRandom` which can be used by other projects so that they don't need to incur the overhead of initializing their own secure random number generator (which takes some time to initialize).
+
 #### `ByteUtils`
 The `java.lang.reflect.Array` class provides nice methods for storing Java primitive types into a byte array and reading them back out.  But the methods are not as flexible as they might be and they don't handle non-primitive types like `String`, `BigInteger`, and `BigDecimal`. The `ByteUtils` class addresses some of these short-comings and provides a consistent interface for all types. This class handles the following type conversions to an from byte arrays:
 
