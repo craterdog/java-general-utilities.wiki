@@ -6,8 +6,7 @@
 
 #### Summary of Changes
 The following changes were made to this project:
- * Updated dependency on java-core-interfaces to version 3.3.
- * Updated dependency on java-general-utilities to version 3.7.
+ * Updated parent pom dependencies to version 3.12.
 
 ### Release 3.6 (January 2015)
 
