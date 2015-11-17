@@ -1,3 +1,13 @@
+### Release 3.8 (November 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-general-utilities%7C3.8%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-general-utilities/3.8/index.html)
+
+#### Summary of Changes
+The following changes were made to this project:
+ * Updated parent pom dependencies to version 3.17.
+
 ### Release 3.7 (August 2015)
 
 #### Quick Links
