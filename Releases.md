@@ -1,8 +1,8 @@
 ### Release 3.8 (November 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-general-utilities%7C3.8%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-general-utilities/3.8/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-general-utilities%7C3.8%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-general-utilities/3.8/index.html)
 
 #### Summary of Changes
 The following changes were made to this project:
@@ -11,8 +11,8 @@ The following changes were made to this project:
 ### Release 3.7 (August 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-general-utilities%7C3.7%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-general-utilities/3.7/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-general-utilities%7C3.7%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-general-utilities/3.7/index.html)
 
 #### Summary of Changes
 The following changes were made to this project:
@@ -21,8 +21,8 @@ The following changes were made to this project:
 ### Release 3.6 (January 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-general-utilities%7C3.6%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-general-utilities/3.6/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-general-utilities%7C3.6%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-general-utilities/3.6/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-general-utilities/issues?q=milestone%3A%22January+2015%22)
 
 #### Summary of Changes
@@ -33,8 +33,8 @@ The following changes were made to this project:
 ### Release 3.5 (December 2014)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-general-utilities%7C3.5%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-general-utilities/3.5/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-general-utilities%7C3.5%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-general-utilities/3.5/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-general-utilities/issues?q=milestone%3A%22December+2014%22)
 
 #### Summary of Changes
@@ -47,8 +47,8 @@ Fixed a [bug](https://github.com/craterdog/java-general-utilities/issues/3) in t
 ### Release 3.3 (October 2014)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-general-utilities%7C3.3%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-general-utilities/3.3/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-general-utilities%7C3.3%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-general-utilities/3.3/index.html)
 
 #### Summary of Changes
  * This is the first stable release of the `java-general-utilities` project.

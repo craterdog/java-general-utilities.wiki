@@ -15,7 +15,7 @@ click [here](https://github.com/craterdog/maven-parent-poms) to get started down
 
 ### Writing Some Code
 When you are ready to start writing code that takes advantage of the _Crater Dog Technologies_™ Java General Utilities classes here are some additional resources that can help:
- * [Java Docs](http://craterdog.github.io/java-general-utilities/latest/index.html)
+ * [Java Docs](https://craterdog.github.io/java-general-utilities/latest/index.html)
  * [Code Examples](https://github.com/craterdog/java-general-utilities/wiki/code-examples)
  * [FAQs](https://github.com/craterdog/java-general-utilities/wiki/frequently-asked-questions)
 
